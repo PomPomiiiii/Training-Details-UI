@@ -1,0 +1,162 @@
+/* ===========================
+   GLOBAL
+=========================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Tahoma, sans-serif;
+}
+
+body {
+    height: 100vh;
+    background: linear-gradient(
+        135deg,
+        #000000,
+        #1c1c3c,
+        #1b3a5f,
+        #6d5d8c,
+        #c9a86a
+    );
+    background-size: 300% 300%;
+    animation: gradientMove 15s ease infinite;
+    color: white;
+}
+
+@keyframes gradientMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* Layout */
+.layout {
+    display: flex;
+    height: 100vh;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 240px;
+    padding: 30px 20px;
+    background: rgba(255,255,255,0.08);
+    backdrop-filter: blur(20px);
+}
+
+.logo {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 40px;
+}
+
+.nav-item {
+    display: block;
+    padding: 12px;
+    margin-bottom: 12px;
+    text-decoration: none;
+    color: #e0e0e0;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.nav-item.active,
+.nav-item:hover {
+    background: rgba(255,255,255,0.2);
+}
+
+/* Main Content */
+.main-content {
+    flex: 1;
+    padding: 40px;
+    overflow-y: auto;
+}
+
+/* Training Info Card */
+.training-info {
+    background: rgba(255,255,255,0.08);
+    backdrop-filter: blur(18px);
+    border-radius: 20px;
+    padding: 30px;
+    margin-bottom: 40px;
+}
+
+.info-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.duration {
+    background: linear-gradient(135deg, #6d5d8c, #c9a86a);
+    padding: 6px 14px;
+    border-radius: 50px;
+    font-size: 12px;
+    white-space: nowrap;
+}
+
+.training-description {
+    font-size: 14px;
+    color: #e5e5e5;
+}
+
+/* Materials Section */
+.materials-section h2 {
+    margin-bottom: 20px;
+}
+
+/* File Cards */
+.file-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.file-card {
+    background: rgba(255,255,255,0.08);
+    backdrop-filter: blur(18px);
+    border-radius: 14px;
+    padding: 18px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.file-info {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.file-name {
+    font-size: 14px;
+}
+
+.file-type {
+    padding: 4px 10px;
+    border-radius: 12px;
+    font-size: 10px;
+    font-weight: bold;
+}
+
+/* File Type Colors */
+.file-type.pdf {
+    background: #ef4444;
+}
+
+.file-type.zip {
+    background: #10b981;
+}
+
+.file-type.video {
+    background: #3b82f6;
+}
+
+.file-btn {
+    padding: 8px 14px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    background: linear-gradient(135deg, #6d5d8c, #c9a86a);
+    color: white;
+}
